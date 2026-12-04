@@ -12,6 +12,8 @@ Install and run
    tilingsgui
    tilingsgui -j 'tilingsgui json object'
 
+Python 3.11 or newer is required.
+
 Note for Linux
 ~~~~~~~~~~~~~~
 
