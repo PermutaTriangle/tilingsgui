@@ -28,13 +28,7 @@ Without them the app still works but pasting won't.
 Note for macOS
 ~~~~~~~~~~~~~~
 
-PyObjC is automatically installed on macOS systems for proper Cocoa/OpenGL integration with pyglet 2.0+. If you encounter OpenGL surface errors, ensure PyObjC is installed:
-
-.. code:: sh
-
-   pip install pyobjc-core pyobjc-framework-Cocoa
-
-This is handled automatically during normal installation.
+pyglet reaches Cocoa and OpenGL through its own ctypes bindings, so TilingsGUI needs no PyObjC on macOS.
 
 **PyPy Users**: TilingsGUI does not run on PyPy on macOS, where PyPy's ctypes cannot drive Cocoa, so the app stops at start with a message. Use CPython on macOS. PyPy may work on Linux and Windows.
 
