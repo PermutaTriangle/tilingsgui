@@ -36,7 +36,7 @@ PyObjC is automatically installed on macOS systems for proper Cocoa/OpenGL integ
 
 This is handled automatically during normal installation.
 
-**PyPy Users**: PyObjC doesn't support PyPy. TilingsGUI automatically configures pyglet to use shadow context disabled mode for PyPy compatibility on macOS.
+**PyPy Users**: TilingsGUI does not run on PyPy on macOS, where PyPy's ctypes cannot drive Cocoa, so the app stops at start with a message. Use CPython on macOS. PyPy may work on Linux and Windows.
 
 Known issues
 ------------
