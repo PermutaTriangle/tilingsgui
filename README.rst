@@ -12,6 +12,8 @@ Install and run
    tilingsgui
    tilingsgui -j 'tilingsgui json object'
 
+Python 3.11 or newer is required.
+
 Note for Linux
 ~~~~~~~~~~~~~~
 
@@ -26,15 +28,9 @@ Without them the app still works but pasting won't.
 Note for macOS
 ~~~~~~~~~~~~~~
 
-PyObjC is automatically installed on macOS systems for proper Cocoa/OpenGL integration with pyglet 2.0+. If you encounter OpenGL surface errors, ensure PyObjC is installed:
+pyglet reaches Cocoa and OpenGL through its own ctypes bindings, so TilingsGUI needs no PyObjC on macOS.
 
-.. code:: sh
-
-   pip install pyobjc-core pyobjc-framework-Cocoa
-
-This is handled automatically during normal installation.
-
-**PyPy Users**: PyObjC doesn't support PyPy. TilingsGUI automatically configures pyglet to use shadow context disabled mode for PyPy compatibility on macOS.
+**PyPy Users**: TilingsGUI does not run on PyPy on macOS, where PyPy's ctypes cannot drive Cocoa, so the app stops at start with a message. Use CPython on macOS. PyPy may work on Linux and Windows.
 
 Known issues
 ------------
